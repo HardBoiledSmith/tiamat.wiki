@@ -36,3 +36,4 @@
   * Yanomami
   * Mission <- 영화 '마션'에서 모티브, 우주 정거장을 연상.
   * Machina <- '데우스 엑스 마키나'
+  * Tiamat (최종 선정)
